@@ -1,4 +1,4 @@
-![](https://github.com/Shraddha-hegde-21/demo/blob/master/photos%20829.jpg)# SHRADDHA HEGDE 
+****![](https://github.com/Shraddha-hegde-21/demo/blob/master/photos%20829.jpg)# SHRADDHA HEGDE 
 
 Sl.no|Name|USN
 -----|----|---
